@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=7AF79A&size=30&center=true&vCenter=true&width=600&lines=Haseeb+Z;UNITY;UNREAL+ENGINE;GODOT;SOLAR2D;GAME+MAKER;BLENDER" alt="Typing SVG" />
 </div>
 
-<h3 align="center">An experienced Unity Developer with a passion for game creation</h3>
+<h3 align="center">An experienced Game Developer with a passion for game creation</h3>
 
 <p align="center">
   <a href="mailto:ch_join@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
