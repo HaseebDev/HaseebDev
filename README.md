@@ -18,7 +18,7 @@ I'm an <strong>Experienced Game Developer</strong> with over 10+ years of expert
 
 Alongside my development work, my <strong>IT degree</strong> has strengthened my knowledge of networking and hardware-level operations, allowing me to solve technical challenges with ease. I bring a combination of creativity and technical know-how to every project, always ready to dive into problem-solving and building better solutions.
 
-More recently I've gone deep into <strong>local-first AI</strong> — running models on hardware I own instead of renting them from an API. Local LLM inference, quantized GGUF weights, RAG over private data, agentic workflows wired through MCP, and self-hosted deployments that stay private, offline-capable, and cheap to run.
+More recently I've gone deep into <strong>local-first AI</strong>: running models on hardware I own instead of renting them from an API. Local LLM inference, quantized GGUF weights, RAG over private data, agentic workflows wired through MCP, and self-hosted deployments that stay private, offline-capable, and cheap to run.
 </p>
 
 ---
@@ -64,19 +64,19 @@ More recently I've gone deep into <strong>local-first AI</strong> — running mo
 <h2 align="center">🧠 Local AI · Agents · Self-Hosted Inference</h2>
 
 <p>
-I run AI on hardware I own. No API keys in the critical path — just quantized weights, a GPU, and a stack I control end to end. That means local inference servers with OpenAI-compatible endpoints, RAG pipelines over private data, agentic workflows connected through MCP, and deployments that keep working when the internet doesn't.
+I run AI on hardware I own. No API keys in the critical path, just quantized weights, a GPU, and a stack I control end to end. That means local inference servers with OpenAI-compatible endpoints, RAG pipelines over private data, agentic workflows connected through MCP, and deployments that keep working when the internet doesn't.
 </p>
 
 | Area | What I work with |
 | :--- | :--- |
-| **Local Inference** | Ollama, llama.cpp, vLLM, LM Studio — GGUF / AWQ / GPTQ quantization, GPU offload, KV-cache tuning, OpenAI-compatible APIs |
-| **Models** | Llama, Qwen, DeepSeek, Mistral, Gemma — plus LoRA / QLoRA fine-tuning on custom datasets |
+| **Local Inference** | Ollama, llama.cpp, vLLM, LM Studio. GGUF / AWQ / GPTQ quantization, GPU offload, KV-cache tuning, OpenAI-compatible APIs |
+| **Models** | Llama, Qwen, DeepSeek, Mistral, Gemma, plus LoRA / QLoRA fine-tuning on custom datasets |
 | **Agentic Workflows** | Tool & function calling, Model Context Protocol (MCP) servers, multi-agent orchestration, structured outputs, prompt pipelines |
 | **RAG & Memory** | Embeddings, vector search (Qdrant, Chroma, pgvector), document ingestion, semantic retrieval over private data |
 | **Self-Hosted Deployment** | Docker, Kubernetes, Proxmox, Linux GPU servers, reverse proxies, auth, monitoring, air-gapped / offline setups |
 | **Generative Media** | ComfyUI, Flux / SDXL pipelines, Whisper speech-to-text, local TTS |
 | **Automation** | n8n, webhooks, scheduled agents, local-first developer tooling |
-| **Datasets** | 31 synthetic, privacy-safe workflow datasets on Hugging Face — HIPAA dental tickets, SOC alert triage, AML anomalies, GDPR audits, IP claims |
+| **Datasets** | 31 synthetic, privacy-safe workflow datasets on Hugging Face: HIPAA dental tickets, SOC alert triage, AML anomalies, GDPR audits, IP claims |
 
 <p align="center">
   <em>Local-first · Private by default · Offline-capable · No vendor lock-in</em>
@@ -87,7 +87,7 @@ I run AI on hardware I own. No API keys in the critical path — just quantized 
 </p>
 
 <p>
-Most client work lives in private repos — happy to walk through the architecture, benchmarks, or deployment setup on request.
+Most client work lives in private repos. Happy to walk through the architecture, benchmarks, or deployment setup on request.
 </p>
 
 ---
@@ -95,11 +95,11 @@ Most client work lives in private repos — happy to walk through the architectu
 <h2 align="center">🤗 Open Datasets</h2>
 
 <p>
-I publish <a href="https://huggingface.co/HaseebDev">synthetic, privacy-safe datasets on Hugging Face</a> — 31 and counting. They're built for training and evaluating agents on real operational workflows: HIPAA dental tickets, SOC alert triage, AML transaction anomalies, GDPR compliance audits, credit-card disputes, IP copyright claims, mortgage and expense audits, and more.
+I publish <a href="https://huggingface.co/HaseebDev">synthetic, privacy-safe datasets on Hugging Face</a>, 31 and counting. They're built for training and evaluating agents on real operational workflows: HIPAA dental tickets, SOC alert triage, AML transaction anomalies, GDPR compliance audits, credit-card disputes, IP copyright claims, mortgage and expense audits, and more.
 </p>
 
 <p>
-Each record carries the full operational context — intake, evidence requested, drafted response, and outcome — rather than a flat prompt/answer pair. That makes them usable for supervised fine-tuning, RAG evaluation, structured-output benchmarks, and tool-use traces. Real workflows are messy; the datasets keep the mess.
+Each record carries the full operational context (intake, evidence requested, drafted response, and outcome) rather than a flat prompt/answer pair. That makes them usable for supervised fine-tuning, RAG evaluation, structured-output benchmarks, and tool-use traces. Real workflows are messy; the datasets keep the mess.
 </p>
 
 <p align="center">
@@ -123,9 +123,9 @@ As my skills grew, so did my understanding of various engines. I explored <stron
 ---
 
 - 🔭 I'm currently working on [Blue Eyes](https://github.com/BadranRaza/Multiplayer-Tic-Tac-Toe)
-- 🧠 Building a local AI stack — self-hosted inference, agentic workflows, and RAG over private data
+- 🧠 Building a local AI stack: self-hosted inference, agentic workflows, and RAG over private data
 - 🤗 Publishing domain datasets for agent training on [Hugging Face](https://huggingface.co/HaseebDev)
-- 🌱 Currently Learning — Advanced Shader Programming in Unity + MCP-based agent tooling
+- 🌱 Currently Learning: Advanced Shader Programming in Unity + MCP-based agent tooling
 - 💬 Ask me about game development, local LLMs, self-hosting AI, or synthetic datasets
 - 📫 How to reach me: [ch_join@hotmail.com](mailto:ch_join@hotmail.com)
 
